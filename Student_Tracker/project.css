@@ -1,0 +1,232 @@
+
+h1{
+    text-align: center;
+    color: #2563eb;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+h2{
+    color: #1e293b;
+    margin-top: 30  px;
+}
+
+#totalCount,
+#completeCount,
+#pendingCount{
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-size: 20px;
+    font-weight: bold;
+}
+form {
+    background: white;
+    border-radius: 12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08) ;
+    padding: 25px;
+    max-width: 500px;
+    margin: 25px auto;
+
+}
+input{
+    background-color: white;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #cbd5e1;
+    box-sizing: border-box;
+
+}
+button{
+    background:#2563eb;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+}
+button:hover{
+    background:#1d4ed8;
+    transform: translateY(-2px);
+}    
+
+#assignmentList{
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0;
+}
+#assignmentList li{
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    list-style: none;
+}
+.completed{
+    background: #dcfce7 !important;
+    border-left: 6px solid #16a34a;
+    opacity: 0.85;
+}
+.completed button{
+    background: #16a34a;
+}
+.delete-btn{
+    background: #dc2626;
+}
+.delete-btn:hover{
+    background: #b91c1c;
+}
+.completed-btn{
+    background: #16a34a;
+}
+.completed-btn:hover{
+    background: #15803d;
+}
+#dashboard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+@media(max-width: 600px){
+    body{
+        padding: 15px;
+    }
+    h1{
+        font-size: 26px;
+    }
+    form{
+        padding: 15px;
+    }
+    #assignmentList li{
+        padding: 15px;
+    }
+    button{
+        width: 100%;
+        margin-top: 8px;
+    }
+}
+.dashboard-card{
+    flex: 1;
+    min-width: 180px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+}
+.dashboard-card h3{
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+.dashboard-card span{
+    font-size: 35px;
+    font-weight: bold;
+    color: #1e293b;
+}
+.total-card{
+    border-top: 5px solid #2563eb;
+
+}
+.completed-card{
+    border-top: 5px solid #16a34a;
+}
+.pending-card{
+    border-top: 5px solid #f59e0b;
+}
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+#dashboard{
+    margin: 30px 0;
+}
+#assignmentList{
+    margin-top: 30px;
+}
+#assignmentFilter{
+    display: block;
+    max-width: 300px;
+    margin: 20px auto;
+    padding: 12px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#assignmentList li{
+    transition: translate Y(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+
+}
+#assignmentList li{
+    font-size: 16px;
+    line-height: 1.8;
+    color: #334155;
+}
+#assignmentList li button{
+    margin-right: 10px;
+    margin-top: 10px;
+}
+h1{
+    font-size: 38px;
+    font-weight: 800px;
+    letter-spacing: -1px;
+    color: #1d4ed8;
+    margin-bottom: 12px;
+}
+h1 + p{
+    text-align: center;
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+footer{
+    text-align: center;
+    margin: 60px;
+    padding: 25px;
+    color: #64748b;
+    border-top: 1px solid #cbd5e1;
+    font-size: 14px;
+}
+footer p{
+    margin: 8px 0;
+}
+footer small{
+    font-size: 13px;
+}
+#searchInput{
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+#searchInput:focus{
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37,99,235,0.3);
+}
+.edit-btn{
+    background: #f59e0b;
+    margin-right: 10px;
+}
+.edit-btn:hover{
+    background: #d97706;
+}
+.status-text.overdue{
+    color: red;
+    font-weight: bold;
+}

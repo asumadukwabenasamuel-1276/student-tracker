@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Students Tracker</title>
+    <link rel="stylesheet" href="project.css">
+    </head>
+
+    <body>
+        <div class="container">
+        <h1>My Assignment Tracker</h1>
+
+        <p>Keep track of your school assignment</p>
+
+        <h2>Assignment Overview</h2>
+
+        
+
+        <div id="dashboard">
+
+            <div class="dashboard-card total-card">
+                <h3>Total Assignments</h3>
+                <span id="totalCount">0</span></p>
+            </div>
+
+            
+            <div class="dashboard-card total-card">
+                <h3>Completed</h3>
+                <span id="completedCount">0</span></p>
+            </div>
+            
+            <div class="dashboard-card total-card">
+                <h3>Pending</h3>
+            <span id="pendingCount">0</span></p>
+            </div>
+
+       </div>
+       
+            
+
+        <form id="assignmentForm">
+
+            <label>Assignment</label>
+            <input type="text" id="assignmentName" 
+            placeholder="Enter the assignment name" required>
+
+            <label>Course Name</label>
+            <input type="text" id="courseName" required>
+
+            <label>Date</label>
+            <input type="date" id="deadline" required>
+
+            <button type="submit">Add Assignment</button>
+            <button type="button"id="cancelEdit">Cancel Edit</button>
+            <button type="button"id="exportAssignments">Export Assignments</button>
+            <button type="button"id="importAssignments">Import Assignments</button>
+             <input type="file" id="importFile"accept="json">
+        </form>
+        
+        <h4>Assignment Lists</h4>
+        <input
+        type="text"
+        id="searchbutton"
+        placeholder="Search assignments">
+        <select id="assignmentFilter">
+                <option value="all">All Assignments</option>
+                <option value="pending">Pending Assignment</option>
+                <option value="completed">Completed Assignment</option>
+            </select>
+        <select id="assignmentSort">
+            <option value="default">Sort By</option>
+            <option value="earliest">Earliest Deadline</option>
+            <option value="latest">Latest Deadline</option>
+            <option value="alphabetical">Name (A-z)</option>
+        </select>    
+            
+        <ol id="assignmentList"></ol>
+
+        </div>
+        <footer>
+            <p>Student Assignment Tracker</p>
+            <small>Stay organized. Stay productive. Keep learning</small>
+            <p>&copy;2026 STudent Tracker by Asumadu Samuel , a student in Accra Technical University.All rights reserved</p>
+        </footer>
+
+        <script src="project.js"></script>
+
+    </body>
+
+
+</html>
